@@ -1,0 +1,6 @@
+node_modules/
+dashboard/dist/
+backend/data.json
+.env
+.env.*
+!.env.example
