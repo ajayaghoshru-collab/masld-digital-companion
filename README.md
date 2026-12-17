@@ -4,7 +4,7 @@
 
 https://ajayaghoshru-collab.github.io/masld-digital-companion/?demo=1&role=patient
 
-![QR code for the patient demo](docs/patient-demo-qr.svg)
+![QR code for the patient demo](docs/patient-demo-qr.png)
 
 The public GitHub Pages deployment is a static, demo-only Progressive Web App. It does not start or connect to the API. All example records are synthetic, and changes stay in browser memory. The QR code opens the patient preview; the page also offers a nurse demo.
 
@@ -12,7 +12,7 @@ The public GitHub Pages deployment is a static, demo-only Progressive Web App. I
 
 ## Deployment
 
-GitHub Actions builds and deploys the static demo to GitHub Pages when changes are pushed to `main`. The build forces demo mode, so opening the public URL directly always shows the synthetic-data demo. The API and Flutter scaffold are not deployed.
+GitHub Actions builds and deploys the static demo to GitHub Pages when changes are pushed to `main`. If Pages has not been enabled yet, open **Settings → Pages** and set the build source to **GitHub Actions**. The build forces demo mode, so opening the public URL directly always shows the synthetic-data demo. The API and Flutter scaffold are not deployed.
 
 ## Local development
 
