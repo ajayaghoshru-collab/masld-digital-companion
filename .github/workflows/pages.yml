@@ -31,6 +31,8 @@ jobs:
           cache-dependency-path: dashboard/package-lock.json
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Install web dependencies
         run: npm ci --prefix dashboard
       - name: Build demo-only site
